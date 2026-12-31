@@ -2,7 +2,7 @@
 
 ![Stop the Larp](medium/00-cover.png)
 
-[看 demo 影片（1 分 43 秒，有音樂）](medium/demo.mp4)
+[看 demo 影片（1 分 43 秒，有音樂）](https://cdn.jsdelivr.net/gh/putao0105/StopTheLarp@5af1c79307/medium/demo.mp4)
 
 一個 SwiftUI 聊天室小遊戲。larp 是網路用語，意思是「在演」：明明不會，卻裝得很會。
 
