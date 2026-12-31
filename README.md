@@ -2,7 +2,7 @@
 
 ![Stop the Larp](medium/00-cover.png)
 
-[看 97 秒 demo 影片](medium/demo.mp4)
+[看 demo 影片（1 分 43 秒，有音樂）](medium/demo.mp4)
 
 一個 SwiftUI 聊天室小遊戲。larp 是網路用語，意思是「在演」：明明不會，卻裝得很會。
 
@@ -26,5 +26,7 @@
 ## 群組裡的人
 
 家豪、奶蛙、屎瑞克、貓神。暱稱致敬網路迷因，都是虛構的同學。頭像全部用 SwiftUI 的 `Circle`、`RoundedRectangle`、`Path` 畫出來，會眨眼。梗圖是網路上的迷因圖，版權屬於原作者，這裡只用在課堂作業。
+
+Demo 影片的音樂：[Corporate Innovative](https://freemusicarchive.org/music/Scott_Holmes/corporate-background-music/Corporate_Innovative_1438/)，Scott Holmes Music，來自 Free Music Archive，授權 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，配合影片長度剪輯過。
 
 這個 App 是跟 AI（Claude）一起做的。
